@@ -1,0 +1,255 @@
+2025-08-15 19:27:57,864 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.0, distance=10.0
+2025-08-15 19:27:57,865 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.5, distance=15.0
+2025-08-15 19:27:57,866 INFO hippodrome.Horse: Created horse: name='Horse3', speed=3.0, distance=12.0
+2025-08-15 19:27:57,867 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3]
+2025-08-15 19:27:57,882 ERROR hippodrome.Hippodrome: Horses list is empty
+2025-08-15 19:27:57,884 ERROR hippodrome.Hippodrome: Horses list is null
+2025-08-15 19:27:57,886 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.1, distance=11.0
+2025-08-15 19:27:57,886 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.2, distance=12.0
+2025-08-15 19:27:57,886 INFO hippodrome.Horse: Created horse: name='Horse3', speed=2.3, distance=13.0
+2025-08-15 19:27:57,886 INFO hippodrome.Horse: Created horse: name='Horse4', speed=2.4, distance=14.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse5', speed=2.5, distance=15.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse6', speed=2.6, distance=16.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse7', speed=2.7, distance=17.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse8', speed=2.8, distance=18.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse9', speed=2.9, distance=19.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse10', speed=3.0, distance=20.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse11', speed=3.1, distance=21.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse12', speed=3.2, distance=22.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse13', speed=3.3, distance=23.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse14', speed=3.4000000000000004, distance=24.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse15', speed=3.5, distance=25.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse16', speed=3.6, distance=26.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse17', speed=3.7, distance=27.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse18', speed=3.8, distance=28.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse19', speed=3.9000000000000004, distance=29.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse20', speed=4.0, distance=30.0
+2025-08-15 19:27:57,887 INFO hippodrome.Horse: Created horse: name='Horse21', speed=4.1, distance=31.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse22', speed=4.2, distance=32.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse23', speed=4.300000000000001, distance=33.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse24', speed=4.4, distance=34.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse25', speed=4.5, distance=35.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse26', speed=4.6, distance=36.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse27', speed=4.7, distance=37.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse28', speed=4.800000000000001, distance=38.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse29', speed=4.9, distance=39.0
+2025-08-15 19:27:57,888 INFO hippodrome.Horse: Created horse: name='Horse30', speed=5.0, distance=40.0
+2025-08-15 19:27:57,888 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3, Horse4, Horse5, Horse6, Horse7, Horse8, Horse9, Horse10, Horse11, Horse12, Horse13, Horse14, Horse15, Horse16, Horse17, Horse18, Horse19, Horse20, Horse21, Horse22, Horse23, Horse24, Horse25, Horse26, Horse27, Horse28, Horse29, Horse30]
+2025-08-15 19:27:58,288 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2025-08-15 19:28:14,119 ERROR hippodrome.Horse: Speed is negative: -2.0
+2025-08-15 19:28:14,131 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:28:14,133 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:28:14,367 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:28:14,373 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:28:14,386 ERROR hippodrome.Horse: Name is blank: ''
+2025-08-15 19:28:14,388 ERROR hippodrome.Horse: Name is blank: ' '
+2025-08-15 19:28:14,390 ERROR hippodrome.Horse: Name is blank: '	'
+2025-08-15 19:28:14,392 ERROR hippodrome.Horse: Name is blank: '
+'
+2025-08-15 19:28:14,394 ERROR hippodrome.Horse: Name is blank: '  	  '
+2025-08-15 19:28:14,395 ERROR hippodrome.Horse: Distance is negative: -10.0
+2025-08-15 19:28:14,396 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:28:14,397 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=0.0
+2025-08-15 19:30:24,686 ERROR hippodrome.Horse: Speed is negative: -2.0
+2025-08-15 19:30:24,700 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:30:24,702 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:30:25,003 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:30:25,010 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:30:25,015 ERROR hippodrome.Horse: Name is blank: ''
+2025-08-15 19:30:25,018 ERROR hippodrome.Horse: Name is blank: ' '
+2025-08-15 19:30:25,020 ERROR hippodrome.Horse: Name is blank: '	'
+2025-08-15 19:30:25,022 ERROR hippodrome.Horse: Name is blank: '
+'
+2025-08-15 19:30:25,024 ERROR hippodrome.Horse: Name is blank: '  	  '
+2025-08-15 19:30:25,025 ERROR hippodrome.Horse: Distance is negative: -10.0
+2025-08-15 19:30:25,027 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:30:25,028 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=0.0
+2025-08-15 19:33:29,703 ERROR hippodrome.Horse: Speed is negative: -2.0
+2025-08-15 19:33:29,717 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:33:29,719 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:33:30,000 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:33:30,007 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:33:30,014 ERROR hippodrome.Horse: Name is blank: ''
+2025-08-15 19:33:30,017 ERROR hippodrome.Horse: Name is blank: ' '
+2025-08-15 19:33:30,019 ERROR hippodrome.Horse: Name is blank: '	'
+2025-08-15 19:33:30,022 ERROR hippodrome.Horse: Name is blank: '
+'
+2025-08-15 19:33:30,024 ERROR hippodrome.Horse: Name is blank: '  	  '
+2025-08-15 19:33:30,026 ERROR hippodrome.Horse: Distance is negative: -10.0
+2025-08-15 19:33:30,028 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:33:30,029 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=0.0
+2025-08-15 19:35:46,105 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.0, distance=10.0
+2025-08-15 19:35:46,107 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.5, distance=15.0
+2025-08-15 19:35:46,108 INFO hippodrome.Horse: Created horse: name='Horse3', speed=3.0, distance=12.0
+2025-08-15 19:35:46,109 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3]
+2025-08-15 19:35:46,124 ERROR hippodrome.Hippodrome: Horses list is empty
+2025-08-15 19:35:46,126 ERROR hippodrome.Hippodrome: Horses list is null
+2025-08-15 19:35:46,128 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.1, distance=11.0
+2025-08-15 19:35:46,128 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.2, distance=12.0
+2025-08-15 19:35:46,128 INFO hippodrome.Horse: Created horse: name='Horse3', speed=2.3, distance=13.0
+2025-08-15 19:35:46,128 INFO hippodrome.Horse: Created horse: name='Horse4', speed=2.4, distance=14.0
+2025-08-15 19:35:46,128 INFO hippodrome.Horse: Created horse: name='Horse5', speed=2.5, distance=15.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse6', speed=2.6, distance=16.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse7', speed=2.7, distance=17.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse8', speed=2.8, distance=18.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse9', speed=2.9, distance=19.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse10', speed=3.0, distance=20.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse11', speed=3.1, distance=21.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse12', speed=3.2, distance=22.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse13', speed=3.3, distance=23.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse14', speed=3.4000000000000004, distance=24.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse15', speed=3.5, distance=25.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse16', speed=3.6, distance=26.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse17', speed=3.7, distance=27.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse18', speed=3.8, distance=28.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse19', speed=3.9000000000000004, distance=29.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse20', speed=4.0, distance=30.0
+2025-08-15 19:35:46,129 INFO hippodrome.Horse: Created horse: name='Horse21', speed=4.1, distance=31.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse22', speed=4.2, distance=32.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse23', speed=4.300000000000001, distance=33.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse24', speed=4.4, distance=34.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse25', speed=4.5, distance=35.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse26', speed=4.6, distance=36.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse27', speed=4.7, distance=37.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse28', speed=4.800000000000001, distance=38.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse29', speed=4.9, distance=39.0
+2025-08-15 19:35:46,130 INFO hippodrome.Horse: Created horse: name='Horse30', speed=5.0, distance=40.0
+2025-08-15 19:35:46,130 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3, Horse4, Horse5, Horse6, Horse7, Horse8, Horse9, Horse10, Horse11, Horse12, Horse13, Horse14, Horse15, Horse16, Horse17, Horse18, Horse19, Horse20, Horse21, Horse22, Horse23, Horse24, Horse25, Horse26, Horse27, Horse28, Horse29, Horse30]
+2025-08-15 19:36:12,743 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.0, distance=10.0
+2025-08-15 19:36:12,745 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.5, distance=15.0
+2025-08-15 19:36:12,745 INFO hippodrome.Horse: Created horse: name='Horse3', speed=3.0, distance=12.0
+2025-08-15 19:36:12,749 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3]
+2025-08-15 19:36:12,761 ERROR hippodrome.Hippodrome: Horses list is empty
+2025-08-15 19:36:12,763 ERROR hippodrome.Hippodrome: Horses list is null
+2025-08-15 19:36:12,764 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.1, distance=11.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.2, distance=12.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse3', speed=2.3, distance=13.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse4', speed=2.4, distance=14.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse5', speed=2.5, distance=15.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse6', speed=2.6, distance=16.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse7', speed=2.7, distance=17.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse8', speed=2.8, distance=18.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse9', speed=2.9, distance=19.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse10', speed=3.0, distance=20.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse11', speed=3.1, distance=21.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse12', speed=3.2, distance=22.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse13', speed=3.3, distance=23.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse14', speed=3.4000000000000004, distance=24.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse15', speed=3.5, distance=25.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse16', speed=3.6, distance=26.0
+2025-08-15 19:36:12,765 INFO hippodrome.Horse: Created horse: name='Horse17', speed=3.7, distance=27.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse18', speed=3.8, distance=28.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse19', speed=3.9000000000000004, distance=29.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse20', speed=4.0, distance=30.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse21', speed=4.1, distance=31.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse22', speed=4.2, distance=32.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse23', speed=4.300000000000001, distance=33.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse24', speed=4.4, distance=34.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse25', speed=4.5, distance=35.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse26', speed=4.6, distance=36.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse27', speed=4.7, distance=37.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse28', speed=4.800000000000001, distance=38.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse29', speed=4.9, distance=39.0
+2025-08-15 19:36:12,766 INFO hippodrome.Horse: Created horse: name='Horse30', speed=5.0, distance=40.0
+2025-08-15 19:36:12,766 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3, Horse4, Horse5, Horse6, Horse7, Horse8, Horse9, Horse10, Horse11, Horse12, Horse13, Horse14, Horse15, Horse16, Horse17, Horse18, Horse19, Horse20, Horse21, Horse22, Horse23, Horse24, Horse25, Horse26, Horse27, Horse28, Horse29, Horse30]
+2025-08-15 19:37:10,306 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.0, distance=10.0
+2025-08-15 19:37:10,308 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.5, distance=15.0
+2025-08-15 19:37:10,308 INFO hippodrome.Horse: Created horse: name='Horse3', speed=3.0, distance=12.0
+2025-08-15 19:37:10,310 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3]
+2025-08-15 19:37:10,322 ERROR hippodrome.Hippodrome: Horses list is empty
+2025-08-15 19:37:10,324 ERROR hippodrome.Hippodrome: Horses list is null
+2025-08-15 19:37:10,326 INFO hippodrome.Horse: Created horse: name='Horse1', speed=2.1, distance=11.0
+2025-08-15 19:37:10,326 INFO hippodrome.Horse: Created horse: name='Horse2', speed=2.2, distance=12.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse3', speed=2.3, distance=13.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse4', speed=2.4, distance=14.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse5', speed=2.5, distance=15.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse6', speed=2.6, distance=16.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse7', speed=2.7, distance=17.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse8', speed=2.8, distance=18.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse9', speed=2.9, distance=19.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse10', speed=3.0, distance=20.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse11', speed=3.1, distance=21.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse12', speed=3.2, distance=22.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse13', speed=3.3, distance=23.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse14', speed=3.4000000000000004, distance=24.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse15', speed=3.5, distance=25.0
+2025-08-15 19:37:10,327 INFO hippodrome.Horse: Created horse: name='Horse16', speed=3.6, distance=26.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse17', speed=3.7, distance=27.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse18', speed=3.8, distance=28.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse19', speed=3.9000000000000004, distance=29.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse20', speed=4.0, distance=30.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse21', speed=4.1, distance=31.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse22', speed=4.2, distance=32.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse23', speed=4.300000000000001, distance=33.0
+2025-08-15 19:37:10,328 INFO hippodrome.Horse: Created horse: name='Horse24', speed=4.4, distance=34.0
+2025-08-15 19:37:10,329 INFO hippodrome.Horse: Created horse: name='Horse25', speed=4.5, distance=35.0
+2025-08-15 19:37:10,329 INFO hippodrome.Horse: Created horse: name='Horse26', speed=4.6, distance=36.0
+2025-08-15 19:37:10,329 INFO hippodrome.Horse: Created horse: name='Horse27', speed=4.7, distance=37.0
+2025-08-15 19:37:10,329 INFO hippodrome.Horse: Created horse: name='Horse28', speed=4.800000000000001, distance=38.0
+2025-08-15 19:37:10,329 INFO hippodrome.Horse: Created horse: name='Horse29', speed=4.9, distance=39.0
+2025-08-15 19:37:10,329 INFO hippodrome.Horse: Created horse: name='Horse30', speed=5.0, distance=40.0
+2025-08-15 19:37:10,329 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Horse1, Horse2, Horse3, Horse4, Horse5, Horse6, Horse7, Horse8, Horse9, Horse10, Horse11, Horse12, Horse13, Horse14, Horse15, Horse16, Horse17, Horse18, Horse19, Horse20, Horse21, Horse22, Horse23, Horse24, Horse25, Horse26, Horse27, Horse28, Horse29, Horse30]
+2025-08-15 19:37:18,771 ERROR hippodrome.Horse: Speed is negative: -2.0
+2025-08-15 19:37:18,784 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:18,786 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:19,699 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:19,723 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:19,728 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:19,732 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:19,734 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:19,755 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:37:19,772 ERROR hippodrome.Horse: Name is blank: ''
+2025-08-15 19:37:19,777 ERROR hippodrome.Horse: Name is blank: ' '
+2025-08-15 19:37:19,781 ERROR hippodrome.Horse: Name is blank: '	'
+2025-08-15 19:37:19,784 ERROR hippodrome.Horse: Name is blank: '
+'
+2025-08-15 19:37:19,787 ERROR hippodrome.Horse: Name is blank: '  	  '
+2025-08-15 19:37:19,789 ERROR hippodrome.Horse: Distance is negative: -10.0
+2025-08-15 19:37:19,792 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:37:19,794 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=0.0
+2025-08-15 19:37:51,424 ERROR hippodrome.Horse: Speed is negative: -2.0
+2025-08-15 19:37:51,437 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:51,438 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:52,288 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:52,305 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:52,311 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:52,315 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:52,318 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:37:52,341 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:37:52,359 ERROR hippodrome.Horse: Name is blank: ''
+2025-08-15 19:37:52,365 ERROR hippodrome.Horse: Name is blank: ' '
+2025-08-15 19:37:52,370 ERROR hippodrome.Horse: Name is blank: '	'
+2025-08-15 19:37:52,374 ERROR hippodrome.Horse: Name is blank: '
+'
+2025-08-15 19:37:52,378 ERROR hippodrome.Horse: Name is blank: '  	  '
+2025-08-15 19:37:52,381 ERROR hippodrome.Horse: Distance is negative: -10.0
+2025-08-15 19:37:52,384 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:37:52,386 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=0.0
+2025-08-15 19:39:09,050 ERROR hippodrome.Horse: Speed is negative: -2.0
+2025-08-15 19:39:09,061 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:39:09,063 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:39:09,775 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:39:09,789 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:39:09,793 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:39:09,796 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:39:09,800 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=10.0
+2025-08-15 19:39:09,816 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:39:09,831 ERROR hippodrome.Horse: Name is blank: ''
+2025-08-15 19:39:09,835 ERROR hippodrome.Horse: Name is blank: ' '
+2025-08-15 19:39:09,838 ERROR hippodrome.Horse: Name is blank: '	'
+2025-08-15 19:39:09,841 ERROR hippodrome.Horse: Name is blank: '
+'
+2025-08-15 19:39:09,844 ERROR hippodrome.Horse: Name is blank: '  	  '
+2025-08-15 19:39:09,847 ERROR hippodrome.Horse: Distance is negative: -10.0
+2025-08-15 19:39:09,849 ERROR hippodrome.Horse: Name is null
+2025-08-15 19:39:09,851 INFO hippodrome.Horse: Created horse: name='Lightning', speed=2.0, distance=0.0
+2025-08-15 19:39:20,032 INFO hippodrome.Horse: Created horse: name='Bucephalus', speed=2.4, distance=0.0
+2025-08-15 19:39:20,034 INFO hippodrome.Horse: Created horse: name='Ace of Spades', speed=2.5, distance=0.0
+2025-08-15 19:39:20,034 INFO hippodrome.Horse: Created horse: name='Zephyr', speed=2.6, distance=0.0
+2025-08-15 19:39:20,034 INFO hippodrome.Horse: Created horse: name='Blaze', speed=2.7, distance=0.0
+2025-08-15 19:39:20,034 INFO hippodrome.Horse: Created horse: name='Lobster', speed=2.8, distance=0.0
+2025-08-15 19:39:20,034 INFO hippodrome.Horse: Created horse: name='Pegasus', speed=2.9, distance=0.0
+2025-08-15 19:39:20,034 INFO hippodrome.Horse: Created horse: name='Cherry', speed=3.0, distance=0.0
+2025-08-15 19:39:20,036 INFO hippodrome.Hippodrome: Created Hippodrome with horses: [Bucephalus, Ace of Spades, Zephyr, Blaze, Lobster, Pegasus, Cherry]
+2025-08-15 19:39:20,036 INFO hippodrome.Main: Hippodrome created with horses: [Bucephalus, Ace of Spades, Zephyr, Blaze, Lobster, Pegasus, Cherry]
+2025-08-15 19:39:40,405 INFO hippodrome.Main: Winner: Cherry
